@@ -1,0 +1,324 @@
+/* =========================
+   Reset básico
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Montserrat', 'Segoe UI', sans-serif;
+    transition: all 0.3s ease;
+}
+
+/* =========================
+   Corpo da página
+========================= */
+body {
+    background-color: #121212;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* =========================
+   Modo claro
+========================= */
+body.light-mode {
+    background-color: #ffffff;
+    color: #222;
+}
+
+body.light-mode .container {
+    background-color: #f8f8f8;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+body.light-mode form input[type="text"],
+body.light-mode input[type="checkbox"] {
+    background-color: #fff;
+    color: #222;
+    border: 1px solid #ddd;
+}
+
+body.light-mode form input[type="text"]:focus {
+    outline: 2px solid #ff85c1;
+}
+
+body.light-mode table th {
+    background-color: #f0f0f0;
+    color: #222;
+}
+
+body.light-mode tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+body.light-mode tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* =========================
+   Container principal
+========================= */
+.container {
+    width: 100%;
+    max-width: 950px;
+    background-color: #1e1e1e;
+    border-radius: 15px;
+    padding: 30px 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* =========================
+   Logo
+========================= */
+.logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.logo img {
+    height: 70px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* =========================
+   Títulos
+========================= */
+h1 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    font-weight: 700; /* fonte gordinha */
+    color: #ff69b4;
+}
+
+h2 {
+    color: #ff85c1;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+/* =========================
+   Formulário
+========================= */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+    align-items: center;
+}
+
+form input[type="text"] {
+    flex: 1 1 200px;
+    padding: 14px 16px;
+    border: none;
+    border-radius: 10px;
+    background-color: #2c2c2c;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+form input[type="text"]::placeholder {
+    color: #ffb6c1;
+}
+
+form input[type="text"]:focus {
+    outline: 2px solid #ff69b4;
+    background-color: #3a3a3a;
+}
+
+form button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 10px;
+    background-color: #ff69b4;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #ff85c1;
+    transform: translateY(-2px);
+}
+
+/* Checkbox estilo moderno */
+form label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #ffb6c1;
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: #ff69b4;
+}
+
+/* =========================
+   Tabela
+========================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 14px 15px;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 600; /* fonte gordinha na tabela */
+}
+
+th {
+    background-color: #282828;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+tr:nth-child(even) {
+    background-color: #1f1f1f;
+}
+
+tr:hover {
+    background-color: #333333;
+}
+
+/* =========================
+   Botões de ação
+========================= */
+button.acao {
+    padding: 8px 14px;
+    margin: 2px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+button.editar {
+    background-color: #ff69b4;
+    color: #fff;
+}
+
+button.editar:hover {
+    background-color: #ff85c1;
+    transform: translateY(-1px);
+}
+
+button.excluir {
+    background-color: #e53935;
+    color: #fff;
+}
+
+button.excluir:hover {
+    background-color: #f55a4e;
+    transform: translateY(-1px);
+}
+
+/* Botão de alternância de tema */
+#toggleTheme {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    background-color: #ff69b4;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+#toggleTheme:hover {
+    background-color: #ff85c1;
+}
+
+/* =========================
+   Responsividade
+========================= */
+@media (max-width: 1024px) {
+    form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    form input[type="text"], form button {
+        width: 100%;
+    }
+
+    th, td {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1rem;
+    }
+
+    th, td {
+        font-size: 0.9rem;
+    }
+
+    button.acao {
+        font-size: 0.85rem;
+        padding: 6px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px 15px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    h2 {
+        font-size: 0.95rem;
+    }
+
+    form input[type="text"] {
+        font-size: 0.95rem;
+        padding: 12px 14px;
+    }
+
+    form button {
+        font-size: 0.95rem;
+        padding: 12px 16px;
+    }
+
+    th, td {
+        font-size: 0.85rem;
+        padding: 10px 8px;
+    }
+}
